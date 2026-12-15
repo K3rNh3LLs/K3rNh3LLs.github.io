@@ -3,19 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="vtore_page_title">V-Tore — Simulateur toroïdal open source</title>
-  <meta name="description" content="V-Tore — simulateur open source du substrat toroïdal rotatif : réseaux de neurones à impulsions, filtre éthique Beer-Lambert, architecture en 5 couches. Validation falsifiable, tests reproductibles, dépôt public.">
+  <title data-i18n="vtore_page_title">V-Tore — Moteur toroïdal, code source disponible</title>
+  <meta name="description" content="Moteur d'inférence en Rust pour modèles GGUF, qui impose à l'attention une topologie toroïdale à 12 modules, et sa version minimale publique en Python. Préprint en préparation : mesures de l'auteur, non répliquées. Les résultats qui n'ont pas passé nos propres contrôles ont été retirés.">
   <meta name="author" content="David Berthelotte">
-  <meta name="keywords" content="V-Tore, V-Tore Engine, substrat toroïdal, Beer-Lambert, réseaux de neurones à impulsions, alignement éthique, open source, UBLinx, David Berthelotte">
+  <meta name="keywords" content="V-Tore, V-Tore Engine, substrat toroïdal, Beer-Lambert, réseaux de neurones à impulsions, moteur d'inférence, code source disponible, UBLinx, David Berthelotte">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="V-Tore — Open source toroidal simulator">
-  <meta property="og:description" content="Open source simulator of the rotating toroidal substrate: spiking neural networks, Beer-Lambert ethical filter, 5-layer architecture.">
+  <meta property="og:title" content="V-Tore — Toroidal engine, source available">
+  <meta property="og:description" content="Rust inference engine for GGUF models that imposes a 12-module toroidal topology on attention, and its public minimal version in Python. Preprint in preparation: author's own measurements, not replicated. Results that failed our own controls have been withdrawn.">
   <meta property="og:url" content="https://davidberthelotte.ca/v-tore.html">
   <meta property="og:image" content="https://davidberthelotte.ca/covers/vol2.jpg">
   <meta property="og:locale" content="fr_CA">
   <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="V-Tore — Open source toroidal simulator">
-  <meta name="twitter:description" content="Open source simulator of the rotating toroidal substrate: spiking neural networks, Beer-Lambert ethical filter, 5-layer architecture.">
+  <meta name="twitter:title" content="V-Tore — Toroidal engine, source available">
+  <meta name="twitter:description" content="Rust inference engine for GGUF models that imposes a 12-module toroidal topology on attention, and its public minimal version in Python. Preprint in preparation: author's own measurements, not replicated. Results that failed our own controls have been withdrawn.">
   <link rel="canonical" href="https://davidberthelotte.ca/v-tore.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -50,8 +50,8 @@
 
     <section id="vtore-hero" class="vtore-hero">
       <h2 data-i18n="vtore_hero_title">V-Tore Engine</h2>
-      <p class="vtore-badge" aria-label="Open Source — UBLinx Open Innovation v1.0">Open Source — UBLinx Open Innovation v1.0</p>
-      <p class="lead" data-i18n="vtore_hero_desc">Simulateur open source du substrat toroïdal rotatif : implémentation des réseaux de neurones à impulsions, du filtre éthique Beer-Lambert et de l'architecture en 5 couches. Validation falsifiable, tests reproductibles, dépôt public.</p>
+      <p class="vtore-badge" data-i18n="vtore_badge">Code source disponible — UBLinx Open Innovation v1.0 (non OSI)</p>
+      <p class="lead" data-i18n="vtore_hero_desc">Moteur d'inférence en Rust pour modèles GGUF, qui impose à l'attention une topologie toroïdale à 12 modules, et sa version minimale publique en Python. Préprint en préparation : mesures de l'auteur, non répliquées. Les résultats qui n'ont pas passé nos propres contrôles ont été retirés.</p>
       <div class="vtore-hero-actions">
         <a href="https://github.com/K3rNh3LLs/vtore-staging" class="btn btn-print" target="_blank" rel="noopener noreferrer" aria-label="Voir le référentiel GitHub V-Tore" data-i18n="vtore_repo_link">Voir le référentiel GitHub</a>
       </div>
@@ -61,32 +61,16 @@
       <h2 data-i18n="vtore_facts_title">Faits & chiffres clés</h2>
       <div class="fact-grid">
         <article class="fact-card">
-          <p class="fact-value" data-i18n="vtore_fact_sagnac_value">3.20 : 1</p>
-          <p class="fact-label" data-i18n="vtore_fact_sagnac_label">Ratio Sagnac (vérification géométrie toroïdale)</p>
+          <p class="fact-value" data-i18n="vtore_fact_status_value">Préprint</p>
+          <p class="fact-label" data-i18n="vtore_fact_status_label">Mesures de l'auteur, non répliquées</p>
         </article>
         <article class="fact-card">
-          <p class="fact-value" data-i18n="vtore_fact_beerlambert_value">1.78e-14 %</p>
-          <p class="fact-label" data-i18n="vtore_fact_beerlambert_label">Erreur résiduelle Beer-Lambert</p>
-        </article>
-        <article class="fact-card">
-          <p class="fact-value" data-i18n="vtore_fact_pythag_value">+48 %</p>
-          <p class="fact-label" data-i18n="vtore_fact_pythag_label">Tore pythagoricien (gain structural)</p>
-        </article>
-        <article class="fact-card">
-          <p class="fact-value" data-i18n="vtore_fact_transpo_value">84,9 M → 9 600</p>
-          <p class="fact-label" data-i18n="vtore_fact_transpo_label">Transposition 84,9 M → 9 600 neurones</p>
-        </article>
-        <article class="fact-card">
-          <p class="fact-value" data-i18n="vtore_fact_loc_value">≈ 150 000</p>
-          <p class="fact-label" data-i18n="vtore_fact_loc_label">Lignes de code (LOC)</p>
-        </article>
-        <article class="fact-card">
-          <p class="fact-value" data-i18n="vtore_fact_tests_value">2 100+</p>
-          <p class="fact-label" data-i18n="vtore_fact_tests_label">Tests automatisés</p>
+          <p class="fact-value" data-i18n="vtore_fact_withdrawn_value">2</p>
+          <p class="fact-label" data-i18n="vtore_fact_withdrawn_label">Résultats réfutés par nos propres contrôles, retirés (ratio Sagnac, tore pythagoricien)</p>
         </article>
         <article class="fact-card">
           <p class="fact-value" data-i18n="vtore_fact_trl_value">TRL 1-2</p>
-          <p class="fact-label" data-i18n="vtore_fact_trl_label">Maturité TRL</p>
+          <p class="fact-label" data-i18n="vtore_fact_trl_label">Maturité TRL (substrat proposé)</p>
         </article>
         <article class="fact-card">
           <p class="fact-value" data-i18n="vtore_fact_license_value">UBLinx</p>
@@ -94,43 +78,34 @@
         </article>
         <article class="fact-card">
           <p class="fact-value" data-i18n="vtore_fact_engines_value">5</p>
-          <p class="fact-label" data-i18n="vtore_fact_engines_label">Moteurs (modules)</p>
+          <p class="fact-label" data-i18n="vtore_fact_engines_label">Modules nommés (rôles visés)</p>
         </article>
         <article class="fact-card">
           <p class="fact-value" data-i18n="vtore_fact_invariants_value">7</p>
-          <p class="fact-label" data-i18n="vtore_fact_invariants_label">Invariants formels</p>
+          <p class="fact-label" data-i18n="vtore_fact_invariants_label">Propriétés du graphe vérifiées par programme</p>
         </article>
       </div>
     </section>
 
     <section id="vtore-engines" class="vtore-engines">
       <h2 data-i18n="vtore_engines_title">Architecture — 5 moteurs</h2>
-      <p data-i18n="vtore_engines_desc">Cinq moteurs spécialisés orchestrent l'acquisition, la transposition toroïdale, le filtrage Beer-Lambert, la réflexion souveraine et l'alignement éthique final.</p>
+      <p data-i18n="vtore_engines_desc">Cinq étapes nommées organisent le traitement : acquisition, transposition toroïdale, amortissement Beer-Lambert, réflexion et alignement. Ce sont des noms de rôles visés ; aucune fonction cognitive n'est mesurée.</p>
     </section>
 
     <section id="vtore-invariants" class="vtore-invariants">
-      <h2 data-i18n="vtore_invariants_title">7 invariants formels</h2>
-      <p data-i18n="vtore_invariants_desc">Sept invariants géométriques et éthiques maintenus à travers toutes les couches garantissent la cohérence et la falsifiabilité du modèle.</p>
+      <h2 data-i18n="vtore_invariants_title">7 propriétés formelles du graphe</h2>
+      <p data-i18n="vtore_invariants_desc">Sept propriétés du graphe à 12 sommets, vérifiées par programme. Elles portent sur le graphe : elles ne garantissent pas le comportement d'un modèle.</p>
     </section>
 
     <section id="vtore-drop" class="vtore-drop">
       <h2 data-i18n="vtore_drop_title">Drop #1 — V-Tore Core</h2>
       <div class="drop-grid">
         <article class="drop-card drop-card--open">
-          <p class="drop-label" data-i18n="research_drop_open_label">Drop #1 OPEN — V-Tore Core + expériences falsifiables + benchmarks</p>
-          <p data-i18n="vtore_drop_open_desc">Dépôt public : code source du cœur V-Tore, protocoles d'expérience falsifiables et benchmarks reproductibles.</p>
+          <p class="drop-label" data-i18n="research_drop_open_label">Drop #1 — V-Tore Core + affirmations falsifiables</p>
+          <p data-i18n="vtore_drop_open_desc">Dépôt public sur GitHub : code du cœur V-Tore, affirmations falsifiables et cas adversariaux.</p>
           <div class="research-actions">
             <span class="zenodo-badge zenodo-badge--public" data-i18n="zenodo_badge_public">Dépôt public</span>
-            <a href="https://doi.org/10.5281/zenodo.21113195" class="btn btn-print" target="_blank" rel="noopener noreferrer" aria-label="Voir le Drop #1 OPEN sur Zenodo" data-i18n="zenodo_view">Voir sur Zenodo</a>
-          </div>
-        </article>
-        <article class="drop-card drop-card--closed">
-          <p class="drop-label" data-i18n="research_drop_closed_label">Drop #1 CLOSED — modèle qwen2.5-1.5b-toroidal.gguf</p>
-          <p data-i18n="vtore_drop_closed_desc">Dépôt privé (accès sur demande) : poids du modèle toroïdal GGUF (qwen2.5-1.5b-toroidal). Accès sur demande par courriel.</p>
-          <div class="research-actions">
-            <span class="zenodo-badge zenodo-badge--private" data-i18n="zenodo_badge_private">Dépôt privé (accès sur demande)</span>
-            <a href="https://doi.org/10.5281/zenodo.21113199" class="btn btn-print" target="_blank" rel="noopener noreferrer" aria-label="Voir le Drop #1 CLOSED sur Zenodo" data-i18n="zenodo_view">Voir sur Zenodo</a>
-            <a href="mailto:berthelotte.d@gmail.com" class="btn btn-epub" aria-label="Demander l'accès au dépôt privé" data-i18n="zenodo_access_request">Demander l'accès</a>
+            <a href="https://github.com/K3rNh3LLs/vtore-staging" class="btn btn-print" target="_blank" rel="noopener noreferrer" data-i18n="research_vtore_repo">Référentiel GitHub</a>
           </div>
         </article>
       </div>
@@ -138,7 +113,7 @@
 
     <section id="vtore-arch" class="vtore-arch">
       <h2 data-i18n="vtore_arch_title">Outil de falsification Arch Linux</h2>
-      <p data-i18n-html="vtore_arch_desc">Image Arch Linux bootable sur clé USB, spécialisée pour la <strong>falsification reproductible et contrôlée</strong> de la thèse V-Tore. À la manière de Tails (root read-only amnésique + volume persistant chiffré) mais avec <strong>persistance des résultats</strong> et publication IPFS des benchmarks. Un chercheur tiers peut mettre la thèse à l'épreuve en minimum d'effort, dans des conditions contrôlées : versions figées, air-gap, moteur testé non altérable, reproductibilité bit-à-bit.</p>
+      <p data-i18n-html="vtore_arch_desc">Image Arch Linux bootable sur clé USB pour la <strong>falsification contrôlée</strong> de la thèse V-Tore. Inspirée de Tails (racine en lecture seule, volume persistant chiffré), avec <strong>conservation des résultats</strong> et publication IPFS optionnelle. Conditions contrôlées : versions figées, réseau coupé au démarrage, moteur testé non modifiable, résultats reproductibles dans la configuration figée de l'image. <strong>Version de juin 2026, conservée comme artefact historique</strong> : plusieurs affirmations de cette version ont depuis été réfutées par nos propres contrôles. Une nouvelle version suivra.</p>
 
       <div class="arch-features">
         <div class="arch-feature"><strong data-i18n="arch_feat_ro">Root read-only (squashfs)</strong><span data-i18n="arch_feat_ro_desc">le moteur testé n'est PAS altérable</span></div>
@@ -158,26 +133,23 @@
         </a>
       </div>
 
-      <p class="arch-integrity" data-i18n-html="arch_integrity_note">Intégrité vérifiable : chaque livrable est accompagné de <code>SHA256SUMS</code>, d'une signature GPG et de <code>MANIFEST.json</code> (+ signature). Vérifiez avant tout usage.</p>
+      <p class="arch-integrity" data-i18n-html="arch_integrity_note">Intégrité vérifiable : <code>SHA256SUMS</code> et <code>MANIFEST.json</code> accompagnent les fichiers. Cette version de juin n'est pas signée par GPG. Vérifiez avant tout usage.</p>
 
       <h3 data-i18n="arch_usage_title">Utilisation sur l'image bootée</h3>
       <pre class="arch-cmd" aria-label="Commandes de falsification V-Tore"><code>vtore-falsify verify           # intégrité (drift, hashes, tags GPG) — abort si compromis
-vtore-falsify drop1            # Drop #1 : 20 claims HIVE (reproductible bit-à-bit)
+vtore-falsify drop1            # Drop #1 : 20 claims HIVE (rejeu dans l'image figée)
 vtore-falsify v2               # simulateur CS : pytest 505 + recalcul CAD
 vtore-falsify v3               # moteur Rust : doctor + bench + proof
 vtore-falsify full              # verify → drop1 → v2 → v3
-vtore-falsify sign &lt;rundir&gt;    # signature GPG du run-manifest
+vtore-falsify sign &lt;rundir&gt;    # signature GPG du run-manifest (clé de l'opérateur)
 vtore-falsify publish &lt;rundir&gt; # pin IPFS du run signé</code></pre>
 
-      <p class="arch-todo-note" data-i18n="arch_todo_note">⚠ Liens de téléchargement à activer : les fichiers (ISO 1.9 Go / ZIP 441 Mo) doivent être publiés (GitHub Release sur vtore-staging ou dépôt Zenodo). Contactez l'auteur pour l'accès anticipé.</p>
+      <p class="arch-todo-note" data-i18n="arch_todo_note">✓ Publié sur GitHub Release (K3rNh3LLs/vtore-staging, juin 2026). Vérifiez l'intégrité avec SHA256SUMS avant usage.</p>
     </section>
 
     <section id="vtore-article" class="vtore-article">
       <h2 data-i18n="vtore_article_title">Article scientifique associé</h2>
-      <p data-i18n="vtore_article_desc">Cadre formel déposé et archivé sur Zenodo (DOI persistant, accès public).</p>
-      <div class="research-actions">
-        <a id="article-link" href="https://doi.org/10.5281/zenodo.21113189" class="btn btn-epub" target="_blank" rel="noopener noreferrer" aria-label="Consulter l'article scientifique sur Zenodo" data-i18n="research_article_link">Consulter l'article (Zenodo)</a>
-      </div>
+      <p data-i18n="vtore_article_desc">Article v3 en préparation : préprint, mesures de l'auteur, non répliquées. Il sera publié ici lorsqu'il aura passé ses portes de vérification.</p>
     </section>
 
     <nav class="vtore-back" aria-label="Retour à l'accueil">
