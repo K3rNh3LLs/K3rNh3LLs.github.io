@@ -2,9 +2,12 @@
 
 <!--LEDGER:BEGIN-->
 
-> Generated 2026-12-15T18:47:44+00:00 from docs/audit/BACKLOG_LEDGER.json — DO NOT hand-edit this block (run `python3 scripts/backlog.py render`).
+> Generated 2026-12-22T19:35:48+00:00 from docs/audit/BACKLOG_LEDGER.json — DO NOT hand-edit this block (run `python3 scripts/backlog.py render`).
 
-**Décompte actionnable (hors réfutés): 5** — open=5 in_progress=0 done=2 deferred=0 hors_champ=0 | réfutés=0 (non comptés)
+**Décompte actionnable (hors réfutés): 6** — open=5 in_progress=1 done=2 deferred=0 hors_champ=0 | réfutés=0 (non comptés)
+
+### 🟣 EN COURS (1)
+- **[HIGH] FB-008** owner=`session-` — `i18n.js:713` — Suspendre la vente des Volumes I a III et le telechargement du Volume IV jusqu'a la nouvelle edition (decision de David, 2026-12-22) : retirer les six liens d'achat et les quatre fichiers books/tome-4-*, afficher les prix arretes le 3 aout, et empecher une synchronisation de remettre les livres en ligne
 
 ### 🔵 OUVERT (5)
 - **[LOW] FB-002** — `index.html:81` — Publier le CV en PDF et remplacer le bouton mort cv_download (href=#, btn-disabled).
@@ -18,6 +21,7 @@
 - **[LOW] FB-005** commit=`7abafe99` branch=`main` — `v-tore.html:172` — Texte code en dur « Liens de telechargement a activer » a aligner sur la cle i18n arch_todo_note (index.html et v-tore.html), visible sans JS.
 
 <!--LEDGER:END-->
+
 
 
 

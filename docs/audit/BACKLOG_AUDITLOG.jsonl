@@ -9,3 +9,5 @@
 {"ts": "2026-12-15T18:47:32+00:00", "event": "claimed", "item_id": "FB-005", "actor": "3df14eb9-7006-4b94-bf73-3ec98fd5ef28"}
 {"ts": "2026-12-15T18:47:44+00:00", "event": "done", "item_id": "FB-001", "actor": "3df14eb9-7006-4b94-bf73-3ec98fd5ef28", "sha": "7abafe99d0a0f460f2d13c204ff86f3c36875d36", "branch": "main"}
 {"ts": "2026-12-15T18:47:44+00:00", "event": "done", "item_id": "FB-005", "actor": "3df14eb9-7006-4b94-bf73-3ec98fd5ef28", "sha": "7abafe99d0a0f460f2d13c204ff86f3c36875d36", "branch": "main"}
+{"ts": "2026-12-22T19:34:51+00:00", "event": "feedback-seeded", "item_id": "FB-008", "actor": "706fad34-1fdc-41bd-b882-72de256dd4b1", "source": "feedback", "reporter": "David"}
+{"ts": "2026-12-22T19:35:48+00:00", "event": "claimed", "item_id": "FB-008", "actor": "session-orchestration-2026-12-22"}

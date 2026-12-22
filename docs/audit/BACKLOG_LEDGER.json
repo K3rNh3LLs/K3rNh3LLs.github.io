@@ -285,6 +285,48 @@
           "reporter": "David"
         }
       ]
+    },
+    {
+      "id": "FB-008",
+      "source": "feedback",
+      "axis": "feedback",
+      "severity": "high",
+      "priority": "P0",
+      "status": "in_progress",
+      "uncertain": false,
+      "owner_session": "session-orchestration-2026-12-22",
+      "claimed_at": "2026-12-22T19:35:48+00:00",
+      "heartbeat_at": "2026-12-22T19:35:48+00:00",
+      "branch": null,
+      "commit_sha": null,
+      "verified": null,
+      "verdict": null,
+      "file": "i18n.js",
+      "line": 713,
+      "summary": "Suspendre la vente des Volumes I a III et le telechargement du Volume IV jusqu'a la nouvelle edition (decision de David, 2026-12-22) : retirer les six liens d'achat et les quatre fichiers books/tome-4-*, afficher les prix arretes le 3 aout, et empecher une synchronisation de remettre les livres en ligne",
+      "evidence": null,
+      "failure_scenario": null,
+      "fix_brief": "feedback from David: Suspendre la vente des Volumes I a III et le telechargement du Volume IV jusqu'a la nouvelle edition (decision de David, 2026-12-22) : retirer les six liens d'achat et les quatre fichiers books/tome-4-*, afficher les prix arretes le 3 aout, et empecher une synchronisation de remettre les livres en ligne",
+      "files_to_modify": [
+        "i18n.js"
+      ],
+      "verify_cmd": "",
+      "deferred_reason": null,
+      "verdict_reason": null,
+      "audit_log": [
+        {
+          "ts": "2026-12-22T19:34:51+00:00",
+          "event": "feedback-seeded",
+          "actor": "706fad34-1fdc-41bd-b882-72de256dd4b1",
+          "source": "feedback",
+          "reporter": "David"
+        },
+        {
+          "ts": "2026-12-22T19:35:48+00:00",
+          "event": "claimed",
+          "actor": "session-orchestration-2026-12-22"
+        }
+      ]
     }
   ]
 }
