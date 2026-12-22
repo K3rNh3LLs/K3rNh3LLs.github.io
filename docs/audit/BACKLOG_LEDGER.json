@@ -292,13 +292,13 @@
       "axis": "feedback",
       "severity": "high",
       "priority": "P0",
-      "status": "in_progress",
+      "status": "done",
       "uncertain": false,
-      "owner_session": "session-orchestration-2026-12-22",
-      "claimed_at": "2026-12-22T19:35:48+00:00",
-      "heartbeat_at": "2026-12-22T19:35:48+00:00",
-      "branch": null,
-      "commit_sha": null,
+      "owner_session": null,
+      "claimed_at": null,
+      "heartbeat_at": null,
+      "branch": "main",
+      "commit_sha": "85aabd17",
       "verified": null,
       "verdict": null,
       "file": "i18n.js",
@@ -325,6 +325,13 @@
           "ts": "2026-12-22T19:35:48+00:00",
           "event": "claimed",
           "actor": "session-orchestration-2026-12-22"
+        },
+        {
+          "ts": "2026-12-22T19:35:49+00:00",
+          "event": "done",
+          "actor": "706fad34-1fdc-41bd-b882-72de256dd4b1",
+          "sha": "85aabd17",
+          "branch": "main"
         }
       ]
     }
